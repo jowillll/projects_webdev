@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b0d" />
+  <title>Plan Your Wash | Day Night Wash @ REVV</title>
+  <meta name="description" content="Plan your visit to Day Night Wash at REVV, Taman Jurong. Choose a preferred arrival window and send your request by WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="booking-body">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav-wrap nav-solid">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="brand-mark">DN</span><span><strong>DAY NIGHT WASH</strong><small>by Driveline · REVV</small></span></a>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </nav>
+  </header>
+
+  <main class="booking-main">
+    <section class="booking-hero container">
+      <div>
+        <div class="eyebrow dark"><span class="pulse"></span> REVV · OPEN 24/7</div>
+        <h1>Plan your next<br><span>8-minute reset.</span></h1>
+        <p>Pick your preferred arrival window, enter your vehicle details, and send the request directly to Driveline on WhatsApp. Walk-ins remain welcome 24/7.</p>
+      </div>
+      <div class="booking-mini-card">
+        <span class="mini-label">YOUR LOCATION</span>
+        <strong>Day Night Wash @ REVV</strong>
+        <p>1 Corporation Dr, #01-03<br>Singapore 619775</p>
+        <div class="mini-row"><span>Hours</span><b>24/7</b></div>
+        <div class="mini-row"><span>Grace period</span><b>30 min</b></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=1+Corporation+Dr+Singapore+619775" target="_blank" rel="noopener">Open in Maps →</a>
+      </div>
+    </section>
+
+    <section class="booking-shell container">
+      <div class="booking-form-card">
+        <div class="booking-progress"><div class="progress-dot active">1</div><div class="progress-line"></div><div class="progress-dot">2</div><div class="progress-line"></div><div class="progress-dot">3</div></div>
+        <form id="bookingForm">
+          <div class="form-section">
+            <span class="form-index">01</span>
+            <div class="form-content">
+              <h2>Choose your wash</h2>
+              <p>Select what you’re coming in for.</p>
+              <div class="package-options">
+                <label class="package-card selected">
+                  <input type="radio" name="package" value="Single Wash" checked>
+                  <span class="package-icon">◌</span>
+                  <span class="package-text"><strong>Single wash</strong><small>Pay at the wash bay</small></span>
+                  <span class="checkmark">✓</span>
+                </label>
+                <label class="package-card">
+                  <input type="radio" name="package" value="Membership Pickup / First Wash">
+                  <span class="package-icon">◆</span>
+                  <span class="package-text"><strong>Member / card pickup</strong><small>Using or collecting membership</small></span>
+                  <span class="checkmark">✓</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-divider"></div>
+
+          <div class="form-section">
+            <span class="form-index">02</span>
+            <div class="form-content">
+              <h2>Preferred arrival</h2>
+              <p>This is a visit-planning request, not a guaranteed bay reservation until Driveline confirms it.</p>
+              <div class="date-time-grid">
+                <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+                <div class="field"><label for="time">Preferred time</label><select id="time" name="time" required></select></div>
+              </div>
+              <div class="time-tip" id="timeTip"><span>✦</span><p><strong>24/7 flexibility:</strong> choose any 30-minute window. Late-night washes are available too.</p></div>
+            </div>
+          </div>
+
+          <div class="form-divider"></div>
+
+          <div class="form-section">
+            <span class="form-index">03</span>
+            <div class="form-content">
+              <h2>Driver details</h2>
+              <p>We’ll use these details to format your WhatsApp request.</p>
+              <div class="fields-grid">
+                <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Johan" autocomplete="name" required></div>
+                <div class="field"><label for="plate">Vehicle plate</label><input id="plate" name="plate" type="text" placeholder="SXX 1234 A" maxlength="12" required></div>
+                <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" placeholder="+65 9XXX XXXX" autocomplete="tel" required></div>
+                <div class="field"><label for="vehicle">Vehicle model <span>optional</span></label><input id="vehicle" name="vehicle" type="text" placeholder="e.g. BMW 3 Series"></div>
+              </div>
+              <label class="consent"><input id="updates" type="checkbox" checked><span>Send me confirmation / follow-up via WhatsApp.</span></label>
+              <button class="btn btn-primary btn-large btn-full" type="submit">Create booking request <span>→</span></button>
+              <p class="form-note">No payment is collected on this page. Your request opens in WhatsApp for you to review and send.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="booking-aside">
+        <div class="aside-card photo-card"><div class="aside-photo"></div><div class="aside-photo-overlay"></div><div class="aside-photo-copy"><span>ZERO BRUSHES</span><strong>Just foam, pressure & air.</strong></div></div>
+        <div class="aside-card checklist-card"><h3>Before you arrive</h3><ul><li><span>✓</span> Vehicle height should be within the bay limit</li><li><span>✓</span> Fold mirrors if your vehicle requires it</li><li><span>✓</span> Follow the bay’s on-screen instructions</li><li><span>✓</span> Stay inside the vehicle during the wash</li></ul></div>
+        <div class="aside-card help-card"><span>Need help?</span><strong>Call +65 8040 9228</strong><a href="tel:+6580409228">Call Driveline →</a></div>
+      </aside>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="confirmationModal" hidden>
+    <div class="confirmation-modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="success-icon">✓</div>
+      <span class="mini-label">REQUEST READY</span>
+      <h2 id="confirmTitle">Your wash plan is ready.</h2>
+      <p id="confirmationText">Review the details below, then send them to Driveline on WhatsApp.</p>
+      <div class="confirmation-summary" id="confirmationSummary"></div>
+      <a class="btn btn-primary btn-large btn-full" id="whatsappLink" href="#" target="_blank" rel="noopener">Send via WhatsApp →</a>
+      <button class="btn btn-secondary btn-full" id="copyBooking" type="button">Copy booking details</button>
+      <small>Walk-ins are still welcome. This request is only confirmed if Driveline replies with a confirmation.</small>
+    </div>
+  </div>
+
+  <footer class="booking-footer"><div class="container"><span>Day Night Wash @ REVV · Open 24/7</span><a href="index.html">driveline concept home →</a></div></footer>
+  <script src="booking.js"></script>
+</body>
+</html>
